@@ -19,6 +19,7 @@ src/                 ← 網站根目錄
 ├── vocab-study.html  ← 單字學習
 ├── grammar-study.html ← 文法學習
 ├── quiz.html ~ quiz6.html ← JLPT 模擬考（僅 N5 有內容）
+├── past-exam.html        ← 考古題解析（目前僅 N4，切換至 N4 後首頁才顯示入口）
 ├── assets/
 │   ├── css/
 │   │   └── main.css     ← 含 ruby rt 假名標注樣式
@@ -29,6 +30,7 @@ src/                 ← 網站根目錄
 │       ├── vocab-study.js
 │       ├── grammar-study.js
 │       ├── quiz.js, quiz2.js ~ quiz6.js
+│       ├── past-exam.js  ← 考古題解析（大類分頁、進度條、解析卡、鍵盤導覽）
 │       ├── tts.js       ← 發音模組（Web Speech API）
 │       └── utils.js     ← 共用工具：fetchJSON, shuffle, toRuby, saveProgress, loadProgress,
 │                            getCurrentLevel, getLevelDataDir, setupLevelSelect
@@ -43,6 +45,7 @@ src/                 ← 網站根目錄
         │                      詞條/讀音/中文意思取自來源網站，羅馬拼音、例句由 AI 依日文知識補寫）
         ├── grammar.json    ← N4 文法（57 句型，取材自 sigure.tw N4文法第01~53課，跳過第27課
         │                      純複習內容；接續/說明/例句/example_ruby 由 AI 依日文知識撰寫）
+        ├── past-exam.json  ← N4 考古題（言語知識 35 題；文法・読解、聴解題尚待補充）
         └── manifest.json   ← quizzes 為空陣列（N4 模擬考尚未製作）
 
 ## 多等級（JLPT Level）架構
