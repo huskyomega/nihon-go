@@ -17,6 +17,7 @@
   const cardQnum      = document.getElementById('card-qnum');
   const cardSvg       = document.getElementById('card-svg');
   const btnPlayScript = document.getElementById('btn-play-script');
+  const cardScript    = document.getElementById('card-script');
   const cardQuestion  = document.getElementById('card-question');
   const cardOptions   = document.getElementById('card-options');
   const cardAnalysis  = document.getElementById('card-analysis');
@@ -104,6 +105,19 @@
 
     const hasScript = Array.isArray(q.script_parts) && q.script_parts.length > 0;
     btnPlayScript.classList.toggle('hidden', !hasScript);
+
+    if (hasScript) {
+      var ROLE_LABEL = { narrator: '（旁白）', male: '男：', female: '女：', child: '孩：' };
+      cardScript.innerHTML = q.script_parts.map(function (p) {
+        var label = ROLE_LABEL[p.role] || '';
+        var cls = p.role === 'narrator' ? 'opacity-60 italic' : '';
+        return '<p class="' + cls + '">' + label + p.text + '</p>';
+      }).join('');
+      cardScript.classList.remove('hidden');
+    } else {
+      cardScript.innerHTML = '';
+      cardScript.classList.add('hidden');
+    }
 
     cardQuestion.innerHTML = q.question.replace(/\n/g, '<br>');
 
