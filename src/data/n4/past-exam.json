@@ -1240,6 +1240,66 @@
           ],
           "answer": 3,
           "analysis": "答案是３（じむしょ／事務所）。先生說「日本語1」在車站前書店和大學內書店都買不到，他會幫大家統一訂購，請在下週上課前到事務所繳費後領取。食堂前雖也有賣日語教材，但那不是這門課用的，請勿搞混。"
+        },
+        {
+          "id": "8番",
+          "section": "問題1",
+          "svg": "<svg viewBox=\"0 0 220 130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:220px\">\n  <rect width=\"220\" height=\"130\" fill=\"#fafaf8\" rx=\"4\"/>\n  <text x=\"103\" y=\"13\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#555\" text-anchor=\"middle\">ア</text>\n  <circle cx=\"92\" cy=\"36\" r=\"16\" fill=\"#d4a820\" stroke=\"#a07810\" stroke-width=\"1.2\"/>\n  <circle cx=\"92\" cy=\"36\" r=\"12\" fill=\"none\" stroke=\"#a07810\" stroke-width=\"0.6\" opacity=\"0.5\"/>\n  <text x=\"92\" y=\"40\" font-size=\"8\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#705800\" text-anchor=\"middle\">100</text>\n  <circle cx=\"113\" cy=\"34\" r=\"16\" fill=\"#d4a820\" stroke=\"#a07810\" stroke-width=\"1.2\"/>\n  <circle cx=\"113\" cy=\"34\" r=\"12\" fill=\"none\" stroke=\"#a07810\" stroke-width=\"0.6\" opacity=\"0.5\"/>\n  <text x=\"113\" y=\"38\" font-size=\"8\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#705800\" text-anchor=\"middle\">100</text>\n  <circle cx=\"103\" cy=\"44\" r=\"16\" fill=\"#d4a820\" stroke=\"#a07810\" stroke-width=\"1.2\"/>\n  <circle cx=\"103\" cy=\"44\" r=\"12\" fill=\"none\" stroke=\"#a07810\" stroke-width=\"0.6\" opacity=\"0.5\"/>\n  <text x=\"103\" y=\"48\" font-size=\"8\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#705800\" text-anchor=\"middle\">100</text>\n  <text x=\"40\" y=\"72\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#555\" text-anchor=\"middle\">イ</text>\n  <path d=\"M 11,110 Q 11,98 22,95 L 50,93 Q 60,93 62,99 L 63,108 Q 62,113 58,113 L 14,113 Q 11,113 11,110 Z\" fill=\"#b8b0a8\" stroke=\"#888078\" stroke-width=\"1\"/>\n  <line x1=\"11\" y1=\"113\" x2=\"63\" y2=\"113\" stroke=\"#808070\" stroke-width=\"2\"/>\n  <line x1=\"22\" y1=\"96\" x2=\"52\" y2=\"94\" stroke=\"#e8e0d8\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/>\n  <path d=\"M 20,120 Q 20,108 31,105 L 59,103 Q 69,103 71,109 L 72,118 Q 71,123 67,123 L 23,123 Q 20,123 20,120 Z\" fill=\"#c8c0b8\" stroke=\"#888078\" stroke-width=\"1\"/>\n  <line x1=\"20\" y1=\"123\" x2=\"72\" y2=\"123\" stroke=\"#808070\" stroke-width=\"2\"/>\n  <line x1=\"31\" y1=\"106\" x2=\"61\" y2=\"104\" stroke=\"#e8e0d8\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/>\n  <text x=\"175\" y=\"72\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#555\" text-anchor=\"middle\">ウ</text>\n  <ellipse cx=\"183\" cy=\"94\" rx=\"16\" ry=\"20\" fill=\"#505860\" stroke=\"#383d48\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"183\" cy=\"94\" rx=\"13\" ry=\"17\" fill=\"#b03028\" stroke=\"#802018\" stroke-width=\"0.8\"/>\n  <rect x=\"179\" y=\"112\" width=\"8\" height=\"16\" rx=\"3\" fill=\"#c09060\" stroke=\"#a07040\" stroke-width=\"1\"/>\n  <circle cx=\"157\" cy=\"108\" r=\"8\" fill=\"#f8f8f0\" stroke=\"#c8c8b8\" stroke-width=\"1\"/>\n  <path d=\"M 153,105 Q 157,107 161,105\" fill=\"none\" stroke=\"#d8d8c8\" stroke-width=\"0.8\"/>\n</svg>",
+          "script_parts": [
+            {
+              "role": "narrator",
+              "text": "町の体育館で男の人と受付の人が話しています。男の人は、来週の日曜日体育館に何を持ってこなければなりませんか。"
+            },
+            {
+              "role": "male",
+              "text": "すみません。来週の日曜日、体育館で卓球がしたいんですが。"
+            },
+            {
+              "role": "female",
+              "text": "はい。卓球は、一人2時間、300円ですが、何時間しますか。"
+            },
+            {
+              "role": "male",
+              "text": "2時間です。"
+            },
+            {
+              "role": "female",
+              "text": "では、こちらに名前と、利用時間のところに2時間と書いてください。"
+            },
+            {
+              "role": "male",
+              "text": "あのう、お金は今日払いますか。"
+            },
+            {
+              "role": "female",
+              "text": "あ、利用するとき、お願いします。"
+            },
+            {
+              "role": "male",
+              "text": "はい。"
+            },
+            {
+              "role": "female",
+              "text": "それから、卓球をするとき、体育館では靴が必要です。卓球の道具はこちらにありますので、自由に使ってください。"
+            },
+            {
+              "role": "male",
+              "text": "はい。ありがとうございます。"
+            },
+            {
+              "role": "narrator",
+              "text": "男の人は、来週の日曜日体育館に何を持ってこなければなりませんか。"
+            }
+          ],
+          "question": "男の人は、来週の日曜日体育館に何を持ってこなければなりませんか。",
+          "options": [
+            "アイ",
+            "アウ",
+            "イウ",
+            "イ"
+          ],
+          "answer": 1,
+          "analysis": "答案是１（アイ＝お金と靴）。受付說「お金は利用するとき（來週当天）再付」，所以ア的お金需要帶；又說「體育館裡要穿室內鞋」，所以イ的靴也要帶。ウ的卓球道具（ラケット等）是體育館的備用品，可自由使用，不需要自帶。"
         }
       ]
     }
