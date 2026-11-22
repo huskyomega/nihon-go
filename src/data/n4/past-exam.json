@@ -1029,6 +1029,34 @@
           ],
           "answer": 3,
           "analysis": "答案是３（6月21日／週三）。今天是7日。先生一開始說「兩週後週五23日有課，請在課前一天22日（週四）之前還書」，但後來說「再下週週四不在學校」，因此期限改為22日的前一天，即21日（週三）。"
+        },
+        {
+          "id": "3番",
+          "section": "問題1",
+          "svg": "<svg viewBox=\"0 0 220 130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:220px\"><rect width=\"220\" height=\"130\" fill=\"#f5f5f3\" rx=\"4\"/><rect x=\"4\" y=\"4\" width=\"104\" height=\"59\" rx=\"2\" fill=\"#f8f8f6\" stroke=\"#bbb\" stroke-width=\"0.8\"/><text x=\"9\" y=\"13\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">1</text><g transform=\"translate(34,24) rotate(-18)\"><rect x=\"-13\" y=\"-9\" width=\"26\" height=\"18\" fill=\"#5888c8\" stroke=\"#3868a8\" stroke-width=\"0.6\"/></g><g transform=\"translate(72,24) rotate(12)\"><rect x=\"-13\" y=\"-9\" width=\"26\" height=\"18\" fill=\"#e06840\" stroke=\"#c05830\" stroke-width=\"0.6\"/></g><ellipse cx=\"28\" cy=\"46\" rx=\"17\" ry=\"7\" fill=\"#e4dece\" stroke=\"#c4b8a8\" stroke-width=\"0.8\"/><ellipse cx=\"17\" cy=\"44\" rx=\"7\" ry=\"5\" fill=\"#d4c8b8\"/><ellipse cx=\"80\" cy=\"46\" rx=\"17\" ry=\"7\" fill=\"#e4dece\" stroke=\"#c4b8a8\" stroke-width=\"0.8\"/><ellipse cx=\"69\" cy=\"44\" rx=\"7\" ry=\"5\" fill=\"#d4c8b8\"/><rect x=\"112\" y=\"4\" width=\"104\" height=\"59\" rx=\"2\" fill=\"#f8f8f6\" stroke=\"#bbb\" stroke-width=\"0.8\"/><text x=\"117\" y=\"13\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">2</text><rect x=\"120\" y=\"14\" width=\"30\" height=\"22\" fill=\"white\" stroke=\"#aaa\" stroke-width=\"0.8\"/><rect x=\"121\" y=\"15\" width=\"28\" height=\"11\" fill=\"#a0c0dc\"/><rect x=\"121\" y=\"25\" width=\"28\" height=\"10\" fill=\"#bca880\"/><rect x=\"170\" y=\"14\" width=\"30\" height=\"22\" fill=\"white\" stroke=\"#aaa\" stroke-width=\"0.8\"/><rect x=\"171\" y=\"15\" width=\"28\" height=\"11\" fill=\"#a0c0dc\"/><rect x=\"171\" y=\"25\" width=\"28\" height=\"10\" fill=\"#bca880\"/><ellipse cx=\"136\" cy=\"46\" rx=\"17\" ry=\"7\" fill=\"#e4dece\" stroke=\"#c4b8a8\" stroke-width=\"0.8\"/><ellipse cx=\"125\" cy=\"44\" rx=\"7\" ry=\"5\" fill=\"#d4c8b8\"/><ellipse cx=\"188\" cy=\"46\" rx=\"17\" ry=\"7\" fill=\"#e4dece\" stroke=\"#c4b8a8\" stroke-width=\"0.8\"/><ellipse cx=\"177\" cy=\"44\" rx=\"7\" ry=\"5\" fill=\"#d4c8b8\"/><rect x=\"4\" y=\"67\" width=\"104\" height=\"59\" rx=\"2\" fill=\"#f8f8f6\" stroke=\"#bbb\" stroke-width=\"0.8\"/><text x=\"9\" y=\"76\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">3</text><g transform=\"translate(34,87) rotate(-18)\"><rect x=\"-13\" y=\"-9\" width=\"26\" height=\"18\" fill=\"#5888c8\" stroke=\"#3868a8\" stroke-width=\"0.6\"/></g><g transform=\"translate(72,87) rotate(12)\"><rect x=\"-13\" y=\"-9\" width=\"26\" height=\"18\" fill=\"#e06840\" stroke=\"#c05830\" stroke-width=\"0.6\"/></g><rect x=\"49\" y=\"99\" width=\"14\" height=\"4\" rx=\"1\" fill=\"#2050a0\" stroke=\"#1040a0\" stroke-width=\"0.5\"/><rect x=\"32\" y=\"102\" width=\"48\" height=\"10\" rx=\"2\" fill=\"#4878a0\" stroke=\"#3060a0\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"111\" width=\"44\" height=\"14\" rx=\"1\" fill=\"#5898c8\" stroke=\"#3060a0\" stroke-width=\"0.8\"/><rect x=\"112\" y=\"67\" width=\"104\" height=\"59\" rx=\"2\" fill=\"#f8f8f6\" stroke=\"#bbb\" stroke-width=\"0.8\"/><text x=\"117\" y=\"76\" font-size=\"9\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">4</text><rect x=\"120\" y=\"77\" width=\"30\" height=\"22\" fill=\"white\" stroke=\"#aaa\" stroke-width=\"0.8\"/><rect x=\"121\" y=\"78\" width=\"28\" height=\"11\" fill=\"#a0c0dc\"/><rect x=\"121\" y=\"88\" width=\"28\" height=\"10\" fill=\"#bca880\"/><rect x=\"170\" y=\"77\" width=\"30\" height=\"22\" fill=\"white\" stroke=\"#aaa\" stroke-width=\"0.8\"/><rect x=\"171\" y=\"78\" width=\"28\" height=\"11\" fill=\"#a0c0dc\"/><rect x=\"171\" y=\"88\" width=\"28\" height=\"10\" fill=\"#bca880\"/><rect x=\"157\" y=\"99\" width=\"14\" height=\"4\" rx=\"1\" fill=\"#2050a0\" stroke=\"#1040a0\" stroke-width=\"0.5\"/><rect x=\"140\" y=\"102\" width=\"48\" height=\"10\" rx=\"2\" fill=\"#4878a0\" stroke=\"#3060a0\" stroke-width=\"0.8\"/><rect x=\"142\" y=\"111\" width=\"44\" height=\"14\" rx=\"1\" fill=\"#5898c8\" stroke=\"#3060a0\" stroke-width=\"0.8\"/></svg>",
+          "script_parts": [
+            {
+              "role": "narrator",
+              "text": "日本語学校で先生が話しています。留学生は小学校に何を持っていかなければなりませんか。"
+            },
+            {
+              "role": "male",
+              "text": "えー、来週、みなみ小学校へ行って、折り紙を子供たちに習いますね。皆さんは、自分の国について写真を見せながら話しますね。写真を忘れないようにしてください。あ、折り紙は小学校にあるものを使います。それから、小学校の建物に入るときには、靴を脱がなければなりませんから、スリッパを持っていってください。お昼ごはんは必要ありません。小学校が準備してくれます。"
+            },
+            {
+              "role": "narrator",
+              "text": "留学生は小学校に何を持っていかなければなりませんか。"
+            }
+          ],
+          "question": "留学生は小学校に何を持っていかなければなりませんか。",
+          "options": [
+            "折り紙とスリッパ",
+            "写真とスリッパ",
+            "折り紙とお弁当",
+            "写真とお弁当"
+          ],
+          "answer": 2,
+          "analysis": "答案是２（写真とスリッパ）。先生說折り紙學校裡有不用帶，午餐由學校準備，但要帶自己國家的照片（皆さんの国の写真）和進建築物用的拖鞋（スリッパ）。"
         }
       ]
     }
