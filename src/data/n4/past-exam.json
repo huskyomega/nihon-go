@@ -1057,6 +1057,54 @@
           ],
           "answer": 2,
           "analysis": "答案是２（写真とスリッパ）。先生說折り紙學校裡有不用帶，午餐由學校準備，但要帶自己國家的照片（皆さんの国の写真）和進建築物用的拖鞋（スリッパ）。"
+        },
+        {
+          "id": "4番",
+          "section": "問題1",
+          "svg": "<svg viewBox=\"0 0 220 130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:220px\"><rect width=\"220\" height=\"130\" fill=\"#fafaf8\" rx=\"4\"/><rect x=\"22\" y=\"4\" width=\"194\" height=\"122\" rx=\"2\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.2\"/><text x=\"4\" y=\"27\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">ア</text><line x1=\"15\" y1=\"22\" x2=\"22\" y2=\"22\" stroke=\"#555\" stroke-width=\"0.8\"/><circle cx=\"30\" cy=\"20\" r=\"2\" fill=\"#555\"/><text x=\"36\" y=\"24\" font-size=\"8\" font-family=\"sans-serif\" fill=\"#333\">クラス：</text><line x1=\"36\" y1=\"31\" x2=\"210\" y2=\"31\" stroke=\"#bbb\" stroke-width=\"0.8\"/><text x=\"4\" y=\"56\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">イ</text><line x1=\"15\" y1=\"51\" x2=\"22\" y2=\"51\" stroke=\"#555\" stroke-width=\"0.8\"/><circle cx=\"30\" cy=\"49\" r=\"2\" fill=\"#555\"/><text x=\"36\" y=\"53\" font-size=\"8\" font-family=\"sans-serif\" fill=\"#333\">名前：</text><line x1=\"36\" y1=\"60\" x2=\"210\" y2=\"60\" stroke=\"#bbb\" stroke-width=\"0.8\"/><text x=\"4\" y=\"85\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">ウ</text><line x1=\"15\" y1=\"80\" x2=\"22\" y2=\"80\" stroke=\"#555\" stroke-width=\"0.8\"/><circle cx=\"30\" cy=\"78\" r=\"2\" fill=\"#555\"/><text x=\"36\" y=\"82\" font-size=\"8\" font-family=\"sans-serif\" fill=\"#333\">じゅうしょ：</text><line x1=\"36\" y1=\"89\" x2=\"210\" y2=\"89\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"36\" y1=\"97\" x2=\"210\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"0.8\"/><text x=\"4\" y=\"113\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">エ</text><line x1=\"15\" y1=\"108\" x2=\"22\" y2=\"108\" stroke=\"#555\" stroke-width=\"0.8\"/><circle cx=\"30\" cy=\"107\" r=\"2\" fill=\"#555\"/><text x=\"36\" y=\"111\" font-size=\"8\" font-family=\"sans-serif\" fill=\"#333\">電話ばんごう：</text><line x1=\"36\" y1=\"118\" x2=\"210\" y2=\"118\" stroke=\"#bbb\" stroke-width=\"0.8\"/></svg>",
+          "script_parts": [
+            {
+              "role": "narrator",
+              "text": "日本語学校で事務所の人と男の学生が話しています。男の学生は何を書きますか。"
+            },
+            {
+              "role": "female",
+              "text": "キムさん、こんにちは。どうしましたか。"
+            },
+            {
+              "role": "male",
+              "text": "あの、先週引っ越しをしたんですが。"
+            },
+            {
+              "role": "female",
+              "text": "そうですか。じゃ、この紙に名前と新しい住所と電話番号を書いてください。"
+            },
+            {
+              "role": "male",
+              "text": "はい、あのう、電話番号も書かなければなりませんか。変わったのは住所だけです。"
+            },
+            {
+              "role": "female",
+              "text": "じゃ、電話番号はいいです。それから、クラスは、来週新しいクラスに変わりますから、書かないでください。"
+            },
+            {
+              "role": "male",
+              "text": "はい。"
+            },
+            {
+              "role": "narrator",
+              "text": "男の学生は何を書きますか。"
+            }
+          ],
+          "question": "男の学生は何を書きますか。",
+          "options": [
+            "アイウエ",
+            "アイウ",
+            "イウエ",
+            "イウ"
+          ],
+          "answer": 4,
+          "analysis": "答案是４（イウ＝名前＋住所）。事務所人員最初要求填名前、住所、電話番號，但學生說電話未更改，故エ不填。クラス（ア）下週才會更新，也不用填。最終只需填名前（イ）和じゅうしょ（ウ）。"
         }
       ]
     }
