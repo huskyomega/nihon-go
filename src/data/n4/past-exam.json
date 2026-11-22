@@ -1644,6 +1644,37 @@
           ],
           "answer": 2,
           "analysis": "答案是２（それはどこで買ったんですか）。想知道朋友的項鍊在哪裡買的，要詢問「已購買的地點」，所以用過去式「どこで買ったんですか」。選項１「どの店で買うつもりですか」是問「打算在哪家店買」，語意不合。選項３「買ったかどうか教えてください」是問「有沒有買」，答非所問。"
+        },
+        {
+          "id": "2番",
+          "section": "問題3",
+          "svg": "<svg viewBox=\"0 0 220 130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:220px\"><rect width=\"220\" height=\"130\" fill=\"#f8f6f2\" rx=\"4\"/><rect x=\"0\" y=\"102\" width=\"220\" height=\"28\" fill=\"#ecdfc8\"/><rect x=\"10\" y=\"82\" width=\"75\" height=\"6\" fill=\"#c8a870\" rx=\"1\"/><rect x=\"20\" y=\"88\" width=\"5\" height=\"16\" fill=\"#b08850\"/><rect x=\"74\" y=\"88\" width=\"5\" height=\"16\" fill=\"#b08850\"/><rect x=\"22\" y=\"74\" width=\"18\" height=\"8\" fill=\"#7090c0\" rx=\"1\"/><rect x=\"41\" y=\"76\" width=\"14\" height=\"6\" fill=\"#c08060\" rx=\"1\"/><rect x=\"130\" y=\"82\" width=\"75\" height=\"6\" fill=\"#c8a870\" rx=\"1\"/><rect x=\"140\" y=\"88\" width=\"5\" height=\"16\" fill=\"#b08850\"/><rect x=\"194\" y=\"88\" width=\"5\" height=\"16\" fill=\"#b08850\"/><rect x=\"96\" y=\"99\" width=\"14\" height=\"6\" fill=\"#f0e8e0\" stroke=\"#c0a898\" stroke-width=\"1\" rx=\"1\"/><polygon points=\"158,8 172,8 165,20\" fill=\"#111\"/><circle cx=\"52\" cy=\"52\" r=\"11\" fill=\"#f4dfc0\" stroke=\"#b08850\" stroke-width=\"1\"/><ellipse cx=\"52\" cy=\"45\" rx=\"11\" ry=\"6\" fill=\"#3a2818\"/><path d=\"M43,63 Q52,61 61,63 L63,88 L41,88 Z\" fill=\"#506888\"/><line x1=\"43\" y1=\"72\" x2=\"22\" y2=\"80\" stroke=\"#f4dfc0\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"61\" y1=\"72\" x2=\"58\" y2=\"80\" stroke=\"#f4dfc0\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"44\" y=\"88\" width=\"7\" height=\"14\" rx=\"2\" fill=\"#38508a\"/><rect x=\"56\" y=\"88\" width=\"7\" height=\"14\" rx=\"2\" fill=\"#38508a\"/><circle cx=\"165\" cy=\"54\" r=\"11\" fill=\"#f4dfc0\" stroke=\"#b08850\" stroke-width=\"1\"/><ellipse cx=\"165\" cy=\"47\" rx=\"11\" ry=\"6\" fill=\"#3a2818\"/><path d=\"M155,65 Q165,61 175,65 L176,90 L154,90 Z\" fill=\"#608050\"/><line x1=\"155\" y1=\"73\" x2=\"110\" y2=\"95\" stroke=\"#f4dfc0\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"175\" y1=\"68\" x2=\"185\" y2=\"80\" stroke=\"#f4dfc0\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"157\" y=\"90\" width=\"7\" height=\"12\" rx=\"2\" fill=\"#405030\"/><rect x=\"169\" y=\"90\" width=\"7\" height=\"12\" rx=\"2\" fill=\"#405030\"/></svg>",
+          "script_parts": [
+            {
+              "role": "narrator",
+              "text": "机の下に自分の消しゴムが落ちました。友達に取ってもらいたいです。何と言いますか。"
+            },
+            {
+              "role": "male",
+              "text": "1. あ、消しゴムを取ってあげようか。"
+            },
+            {
+              "role": "male",
+              "text": "2. ごめん、消しゴムを拾ってくれる？"
+            },
+            {
+              "role": "male",
+              "text": "3. ねえ、消しゴムが落ちたそうだよ。"
+            }
+          ],
+          "question": "机の下に自分の消しゴムが落ちました。友達に取ってもらいたいです。何と言いますか。",
+          "options": [
+            "あ、消しゴムを取ってあげようか。",
+            "ごめん、消しゴムを拾ってくれる？",
+            "ねえ、消しゴムが落ちたそうだよ。"
+          ],
+          "answer": 2,
+          "analysis": "答案是２（ごめん、消しゴムを拾ってくれる？）。自己的橡皮擦掉了，要請朋友幫忙撿起來，用「〜てくれる？」請求對方為自己做某事，語意正確。選項１「取ってあげようか」是自己主動要幫對方，立場相反。選項３「落ちたそうだよ」只是傳達消息（聽說掉了），沒有表達請求。"
         }
       ]
     }
