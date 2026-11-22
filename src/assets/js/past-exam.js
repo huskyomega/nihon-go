@@ -1,0 +1,170 @@
+/**
+ * past-exam.js — 考古題解析
+ */
+
+(function () {
+  const LEVEL = getCurrentLevel();
+  const STATE_KEY = `nihongo_past_exam_state_${LEVEL}`;
+
+  let categories = [];
+  let currentCatIndex = 0;
+  let currentIndex = 0;
+
+  const categoryTabs  = document.getElementById('category-tabs');
+  const progressBar   = document.getElementById('progress-bar');
+  const progressLabel = document.getElementById('progress-label');
+  const cardScene     = document.getElementById('card-scene');
+  const cardQnum      = document.getElementById('card-qnum');
+  const cardQuestion  = document.getElementById('card-question');
+  const cardOptions   = document.getElementById('card-options');
+  const cardAnalysis  = document.getElementById('card-analysis');
+  const btnPrev       = document.getElementById('btn-prev');
+  const btnNext       = document.getElementById('btn-next');
+  const errorScreen   = document.getElementById('error-screen');
+
+  function currentCategory() {
+    return categories[currentCatIndex];
+  }
+
+  function currentQuestions() {
+    return currentCategory() ? currentCategory().questions : [];
+  }
+
+  function renderCard() {
+    const qs = currentQuestions();
+    const q = qs[currentIndex];
+    if (!q) return;
+
+    cardQnum.textContent = `問題 ${q.id}`;
+    cardQuestion.innerHTML = q.question.replace(/\n/g, '<br>');
+
+    cardOptions.innerHTML = q.options.map(function (opt, i) {
+      const num = i + 1;
+      const isCorrect = num === q.answer;
+      const baseClass = 'flex items-start gap-2 rounded-lg px-3 py-2 text-sm';
+      const colorClass = isCorrect
+        ? 'bg-success/20 text-primary-content font-bold'
+        : 'opacity-60';
+      return `<li class="${baseClass} ${colorClass}">
+        <span class="shrink-0 w-5 text-center">${num}</span>
+        <span>${opt}</span>
+        ${isCorrect ? '<span class="ml-auto shrink-0">✓</span>' : ''}
+      </li>`;
+    }).join('');
+
+    cardAnalysis.textContent = q.analysis;
+
+    btnPrev.disabled = currentIndex === 0;
+    btnNext.disabled = currentIndex === qs.length - 1;
+
+    updateProgress();
+    saveState();
+  }
+
+  function updateProgress() {
+    const qs = currentQuestions();
+    const total = qs.length;
+    const pos = total > 0 ? currentIndex + 1 : 0;
+    progressLabel.textContent = `${pos} / ${total}`;
+    progressBar.max = Math.max(total - 1, 1);
+    progressBar.value = currentIndex;
+  }
+
+  function switchCategory(idx) {
+    currentCatIndex = idx;
+    currentIndex = 0;
+
+    document.querySelectorAll('#category-tabs .cat-btn').forEach(function (tab, i) {
+      tab.classList.toggle('btn-accent', i === idx);
+      tab.classList.toggle('btn-outline', i !== idx);
+    });
+
+    renderCard();
+  }
+
+  function saveState() {
+    const qs = currentQuestions();
+    const q = qs[currentIndex];
+    saveProgress(STATE_KEY, { cat: currentCatIndex, qId: q ? q.id : null });
+  }
+
+  function restoreState() {
+    const saved = loadProgress(STATE_KEY);
+    if (!saved) return;
+    if (typeof saved.cat === 'number' && saved.cat < categories.length) {
+      currentCatIndex = saved.cat;
+    }
+    if (saved.qId) {
+      const idx = currentQuestions().findIndex(function (q) { return q.id === saved.qId; });
+      if (idx !== -1) currentIndex = idx;
+    }
+  }
+
+  function bindEvents() {
+    document.querySelectorAll('#category-tabs .cat-btn').forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        switchCategory(parseInt(tab.dataset.cat, 10));
+      });
+    });
+
+    btnPrev.addEventListener('click', function () {
+      if (currentIndex > 0) { currentIndex--; renderCard(); }
+    });
+
+    btnNext.addEventListener('click', function () {
+      if (currentIndex < currentQuestions().length - 1) { currentIndex++; renderCard(); }
+    });
+
+    progressBar.addEventListener('input', function () {
+      currentIndex = parseInt(progressBar.value, 10);
+      renderCard();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      switch (e.key) {
+        case 'ArrowLeft':
+        case 'j':
+          if (currentIndex > 0) { currentIndex--; renderCard(); }
+          break;
+        case 'ArrowRight':
+        case 'k':
+          if (currentIndex < currentQuestions().length - 1) { currentIndex++; renderCard(); }
+          break;
+      }
+    });
+  }
+
+  function setupTheme() {
+    const toggle = document.getElementById('theme-toggle');
+    const html = document.documentElement;
+    const saved = localStorage.getItem('nihongo_theme');
+    if (saved === 'dark') { html.dataset.theme = 'dark'; toggle.checked = true; }
+    toggle.addEventListener('change', function () {
+      const theme = toggle.checked ? 'dark' : 'cupcake';
+      html.dataset.theme = theme;
+      localStorage.setItem('nihongo_theme', theme);
+    });
+  }
+
+  async function init() {
+    setupTheme();
+    setupLevelBadge();
+
+    try {
+      const data = await fetchJSON(`data/${getLevelDataDir()}/past-exam.json`);
+      categories = data.categories;
+    } catch (e) {
+      console.error('[past-exam] 無法載入資料', e);
+      cardScene.style.display = 'none';
+      document.getElementById('nav-btns').style.display = 'none';
+      errorScreen.classList.remove('hidden');
+      return;
+    }
+
+    restoreState();
+    switchCategory(currentCatIndex);
+    bindEvents();
+  }
+
+  init();
+})();

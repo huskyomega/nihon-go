@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="assets/icons/nihongo_icon_mono.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>考古題解析 — NihonGo</title>
+  <link href="assets/vendor/daisyui.min.css" rel="stylesheet">
+  <script src="assets/vendor/tailwind.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="min-h-screen bg-base-200">
+
+  <header class="navbar bg-base-100 shadow-sm">
+    <div class="navbar-start">
+      <a href="index.html" class="btn btn-ghost text-base">← 返回</a>
+    </div>
+    <div class="navbar-center">
+      <span class="text-lg font-bold">考古題解析</span>
+    </div>
+    <div class="navbar-end px-4 gap-3">
+      <span id="level-badge" class="badge badge-outline"></span>
+      <label class="swap swap-rotate">
+        <input type="checkbox" id="theme-toggle">
+        <span class="swap-on"><img src="assets/icons/dark_mode.svg" class="theme-icon w-6 h-6" alt=""></span>
+        <span class="swap-off"><img src="assets/icons/light_mode.svg" class="theme-icon w-6 h-6" alt=""></span>
+      </label>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-6 max-w-lg">
+
+    <!-- 大類 tab -->
+    <div class="mb-3">
+      <div class="flex gap-2 overflow-x-auto pb-1 scrollbar-hide" id="category-tabs">
+        <button class="btn btn-xs btn-accent shrink-0 cat-btn" data-cat="0">言語知識（文字・語彙）</button>
+        <button class="btn btn-xs btn-outline shrink-0 cat-btn" data-cat="1">言語知識（文法）・読解</button>
+        <button class="btn btn-xs btn-outline shrink-0 cat-btn" data-cat="2">聴解</button>
+      </div>
+    </div>
+
+    <!-- 進度 -->
+    <div class="flex items-center justify-end mb-2">
+      <span class="text-sm text-base-content/60" id="progress-label">— / —</span>
+    </div>
+    <input type="range" class="range range-primary range-xs w-full mb-6" id="progress-bar" min="0" max="0" value="0" step="1">
+
+    <!-- 題目卡 -->
+    <div class="card bg-primary text-primary-content shadow-xl mb-6" id="card-scene">
+      <div class="card-body py-8">
+        <div class="text-xs badge badge-outline mb-3" id="card-qnum"></div>
+        <div class="text-base font-semibold mb-4 leading-relaxed" id="card-question"></div>
+        <ol class="space-y-2 mb-4" id="card-options"></ol>
+        <div class="divider my-1 opacity-30"></div>
+        <div class="mt-2">
+          <div class="text-xs opacity-60 mb-1">解析</div>
+          <div class="text-sm opacity-90 leading-relaxed" id="card-analysis"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 上一題 / 下一題 -->
+    <div class="flex gap-4 justify-center" id="nav-btns">
+      <button class="btn btn-outline flex-1" id="btn-prev">← 上一題</button>
+      <button class="btn btn-primary flex-1" id="btn-next">下一題 →</button>
+    </div>
+
+    <!-- 錯誤畫面 -->
+    <div class="hidden card bg-base-100 shadow-xl" id="error-screen">
+      <div class="card-body items-center text-center py-10">
+        <div class="text-5xl mb-4">⚠️</div>
+        <h2 class="card-title text-xl mb-2">無法載入資料</h2>
+        <p class="text-base-content/60 text-sm mb-4">請用本機伺服器開啟，而非直接點開檔案。</p>
+        <div class="mockup-code text-left text-xs w-full max-w-xs">
+          <pre><code>cd src
+python3 -m http.server 8080</code></pre>
+        </div>
+        <p class="text-base-content/40 text-xs mt-3">然後開啟 http://localhost:8080</p>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/past-exam.js"></script>
+</body>
+</html>
