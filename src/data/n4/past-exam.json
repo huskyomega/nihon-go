@@ -1105,6 +1105,66 @@
           ],
           "answer": 4,
           "analysis": "答案是４（イウ＝名前＋住所）。事務所人員最初要求填名前、住所、電話番號，但學生說電話未更改，故エ不填。クラス（ア）下週才會更新，也不用填。最終只需填名前（イ）和じゅうしょ（ウ）。"
+        },
+        {
+          "id": "5番",
+          "section": "問題1",
+          "svg": "<svg viewBox=\"0 0 220 130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:220px\">\n  <rect width=\"220\" height=\"130\" fill=\"#fafaf8\" rx=\"4\"/>\n  <rect x=\"50\" y=\"18\" width=\"93\" height=\"8\" rx=\"2\" fill=\"#d4c4a0\" stroke=\"#b0a080\" stroke-width=\"1\"/>\n  <rect x=\"128\" y=\"10\" width=\"12\" height=\"8\" rx=\"3\" fill=\"#d0c8c0\" stroke=\"#a09888\" stroke-width=\"0.8\"/>\n  <rect x=\"8\" y=\"20\" width=\"22\" height=\"45\" rx=\"5\" fill=\"#c0bab8\" stroke=\"#909088\" stroke-width=\"1\"/>\n  <ellipse cx=\"22\" cy=\"66\" rx=\"26\" ry=\"7\" fill=\"#c8c2c0\" stroke=\"#909088\" stroke-width=\"1\"/>\n  <rect x=\"19\" y=\"73\" width=\"6\" height=\"20\" fill=\"#b0a8a0\" stroke=\"#909088\" stroke-width=\"0.8\"/>\n  <ellipse cx=\"22\" cy=\"95\" rx=\"20\" ry=\"4\" fill=\"#c0b8b4\" stroke=\"#909088\" stroke-width=\"0.8\"/>\n  <rect x=\"63\" y=\"26\" width=\"80\" height=\"97\" fill=\"#e8e0d8\" stroke=\"#a09080\" stroke-width=\"1.5\"/>\n  <line x1=\"63\" y1=\"45\" x2=\"143\" y2=\"45\" stroke=\"#a09080\" stroke-width=\"1\"/>\n  <line x1=\"63\" y1=\"63\" x2=\"143\" y2=\"63\" stroke=\"#a09080\" stroke-width=\"1\"/>\n  <line x1=\"63\" y1=\"81\" x2=\"143\" y2=\"81\" stroke=\"#a09080\" stroke-width=\"1\"/>\n  <line x1=\"63\" y1=\"99\" x2=\"143\" y2=\"99\" stroke=\"#a09080\" stroke-width=\"1\"/>\n  <rect x=\"95\" y=\"34\" width=\"16\" height=\"4\" rx=\"2\" fill=\"#b8b0a8\" stroke=\"#908070\" stroke-width=\"0.8\"/>\n  <rect x=\"95\" y=\"52\" width=\"16\" height=\"4\" rx=\"2\" fill=\"#b8b0a8\" stroke=\"#908070\" stroke-width=\"0.8\"/>\n  <rect x=\"95\" y=\"70\" width=\"16\" height=\"4\" rx=\"2\" fill=\"#b8b0a8\" stroke=\"#908070\" stroke-width=\"0.8\"/>\n  <rect x=\"95\" y=\"88\" width=\"16\" height=\"4\" rx=\"2\" fill=\"#b8b0a8\" stroke=\"#908070\" stroke-width=\"0.8\"/>\n  <rect x=\"78\" y=\"108\" width=\"50\" height=\"4\" rx=\"2\" fill=\"#b0a898\" stroke=\"#908070\" stroke-width=\"0.8\"/>\n  <line x1=\"143\" y1=\"36\" x2=\"157\" y2=\"36\" stroke=\"#555\" stroke-width=\"1.2\"/>\n  <text x=\"160\" y=\"40\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">1</text>\n  <line x1=\"143\" y1=\"54\" x2=\"157\" y2=\"54\" stroke=\"#555\" stroke-width=\"1.2\"/>\n  <text x=\"160\" y=\"58\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">2</text>\n  <line x1=\"143\" y1=\"72\" x2=\"157\" y2=\"72\" stroke=\"#555\" stroke-width=\"1.2\"/>\n  <text x=\"160\" y=\"76\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">3</text>\n  <line x1=\"143\" y1=\"90\" x2=\"157\" y2=\"90\" stroke=\"#555\" stroke-width=\"1.2\"/>\n  <text x=\"160\" y=\"94\" font-size=\"12\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#333\">4</text>\n</svg>",
+          "script_parts": [
+            {
+              "role": "narrator",
+              "text": "会社で女の人と男の人が電話で話しています。女の人はどこから資料を持っていきますか。"
+            },
+            {
+              "role": "female",
+              "text": "はい、鈴木です。"
+            },
+            {
+              "role": "male",
+              "text": "あ、もしもし。木村だけど、ごめん、急いで会議室まで資料を持ってきてもらえる？"
+            },
+            {
+              "role": "female",
+              "text": "はい。"
+            },
+            {
+              "role": "male",
+              "text": "僕の机の引き出しに入っているんだ。"
+            },
+            {
+              "role": "female",
+              "text": "はい。"
+            },
+            {
+              "role": "male",
+              "text": "ええと、多分、引き出しの下から2番目に入っていると思う。茶色い封筒に入っているからすぐ分かると思うよ。"
+            },
+            {
+              "role": "female",
+              "text": "はい、分かりました。下から2番目ですね。"
+            },
+            {
+              "role": "male",
+              "text": "あ、ごめん。そのもう一つ上だ。"
+            },
+            {
+              "role": "female",
+              "text": "はい、急いで持っていきます。"
+            },
+            {
+              "role": "narrator",
+              "text": "女の人はどこから資料を持っていきますか。"
+            }
+          ],
+          "question": "女の人はどこから資料を持っていきますか。",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "analysis": "答案是３。活動式抽屜台共5段，僅上方4段標有號碼（1〜4），最下方為無標號的大型文件抽屜。木村說「下から2番目（下數第2格）」，最下無標號抽屜為下から1番目，故「下から2番目」即為標有「４」的抽屜。鈴木確認後，木村更正說「そのもう一つ上（再往上一格）」，因此最終是標有「３」的抽屜。"
         }
       ]
     }
