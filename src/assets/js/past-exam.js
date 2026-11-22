@@ -15,12 +15,70 @@
   const progressLabel = document.getElementById('progress-label');
   const cardScene     = document.getElementById('card-scene');
   const cardQnum      = document.getElementById('card-qnum');
+  const cardSvg       = document.getElementById('card-svg');
+  const btnPlayScript = document.getElementById('btn-play-script');
   const cardQuestion  = document.getElementById('card-question');
   const cardOptions   = document.getElementById('card-options');
   const cardAnalysis  = document.getElementById('card-analysis');
   const btnPrev       = document.getElementById('btn-prev');
   const btnNext       = document.getElementById('btn-next');
   const errorScreen   = document.getElementById('error-screen');
+
+  // ── 多聲道 TTS (聴解用) ─────────────────────────────────
+  const ROLE_PITCH = { narrator: 1.0, male: 0.7, female: 1.0, child: 1.55 };
+  let _scriptQueue = [];
+  let _keepAliveTimer = null;
+
+  function _startKeepAlive() {
+    _stopKeepAlive();
+    _keepAliveTimer = setInterval(function () {
+      if (!window.speechSynthesis) return;
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.pause();
+        window.speechSynthesis.resume();
+      } else {
+        _stopKeepAlive();
+      }
+    }, 10000);
+  }
+
+  function _stopKeepAlive() {
+    if (_keepAliveTimer !== null) { clearInterval(_keepAliveTimer); _keepAliveTimer = null; }
+  }
+
+  function _speakNext() {
+    if (!_scriptQueue.length) { _stopKeepAlive(); return; }
+    const part = _scriptQueue.shift();
+    const pitch = ROLE_PITCH[part.role] !== undefined ? ROLE_PITCH[part.role] : 1.0;
+    const utter = new SpeechSynthesisUtterance(part.text);
+    utter.lang = 'ja-JP';
+    utter.rate = 0.9;
+    utter.pitch = pitch;
+    const voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+    const jaVoice = voices.find(function (v) { return v.lang === 'ja-JP' && v.name.includes('Google'); }) ||
+                    voices.find(function (v) { return v.lang === 'ja-JP'; }) ||
+                    voices.find(function (v) { return v.lang.startsWith('ja'); });
+    if (jaVoice) utter.voice = jaVoice;
+    utter.onend = _speakNext;
+    utter.onerror = _speakNext;
+    window.speechSynthesis.speak(utter);
+  }
+
+  function speakScript(parts) {
+    stopScript();
+    _scriptQueue = parts.slice();
+    _startKeepAlive();
+    _speakNext();
+  }
+
+  function stopScript() {
+    _scriptQueue = [];
+    _stopKeepAlive();
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+  }
+  // ──────────────────────────────────────────────────────
+
+  let currentQ = null;
 
   function currentCategory() {
     return categories[currentCatIndex];
@@ -35,7 +93,18 @@
     const q = qs[currentIndex];
     if (!q) return;
 
-    cardQnum.textContent = `問題 ${q.id}`;
+    stopScript();
+    currentQ = q;
+
+    cardQnum.textContent = q.section ? `${q.section}  ${q.id}` : `問題 ${q.id}`;
+
+    const hasSvg = typeof q.svg === 'string' && q.svg.length > 0;
+    cardSvg.innerHTML = hasSvg ? q.svg : '';
+    cardSvg.classList.toggle('hidden', !hasSvg);
+
+    const hasScript = Array.isArray(q.script_parts) && q.script_parts.length > 0;
+    btnPlayScript.classList.toggle('hidden', !hasScript);
+
     cardQuestion.innerHTML = q.question.replace(/\n/g, '<br>');
 
     cardOptions.innerHTML = q.options.map(function (opt, i) {
@@ -105,6 +174,12 @@
       tab.addEventListener('click', function () {
         switchCategory(parseInt(tab.dataset.cat, 10));
       });
+    });
+
+    btnPlayScript.addEventListener('click', function () {
+      if (currentQ && Array.isArray(currentQ.script_parts)) {
+        speakScript(currentQ.script_parts);
+      }
     });
 
     btnPrev.addEventListener('click', function () {
