@@ -1165,6 +1165,54 @@
           ],
           "answer": 3,
           "analysis": "答案是３。活動式抽屜台共5段，僅上方4段標有號碼（1〜4），最下方為無標號的大型文件抽屜。木村說「下から2番目（下數第2格）」，最下無標號抽屜為下から1番目，故「下から2番目」即為標有「４」的抽屜。鈴木確認後，木村更正說「そのもう一つ上（再往上一格）」，因此最終是標有「３」的抽屜。"
+        },
+        {
+          "id": "6番",
+          "section": "問題1",
+          "svg": "<svg viewBox=\"0 0 220 130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:220px\">\n  <rect width=\"220\" height=\"130\" fill=\"#fafaf8\" rx=\"4\"/>\n  <rect x=\"5\" y=\"5\" width=\"100\" height=\"55\" rx=\"2\" fill=\"#f4f0ec\" stroke=\"#b8b0a8\" stroke-width=\"1\"/>\n  <text x=\"9\" y=\"18\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#555\">1</text>\n  <rect x=\"115\" y=\"5\" width=\"100\" height=\"55\" rx=\"2\" fill=\"#f4f0ec\" stroke=\"#b8b0a8\" stroke-width=\"1\"/>\n  <text x=\"119\" y=\"18\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#555\">2</text>\n  <rect x=\"5\" y=\"70\" width=\"100\" height=\"55\" rx=\"2\" fill=\"#f4f0ec\" stroke=\"#b8b0a8\" stroke-width=\"1\"/>\n  <text x=\"9\" y=\"83\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#555\">3</text>\n  <rect x=\"115\" y=\"70\" width=\"100\" height=\"55\" rx=\"2\" fill=\"#f4f0ec\" stroke=\"#b8b0a8\" stroke-width=\"1\"/>\n  <text x=\"119\" y=\"83\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#555\">4</text>\n  <line x1=\"5\" y1=\"52\" x2=\"105\" y2=\"52\" stroke=\"#c8b898\" stroke-width=\"0.8\"/>\n  <rect x=\"70\" y=\"15\" width=\"30\" height=\"10\" rx=\"1\" fill=\"#d8d0c8\" stroke=\"#b8b0a8\" stroke-width=\"0.8\"/>\n  <rect x=\"73\" y=\"16\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"82\" y=\"16\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"91\" y=\"16\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"70\" y=\"27\" width=\"30\" height=\"10\" rx=\"1\" fill=\"#d8d0c8\" stroke=\"#b8b0a8\" stroke-width=\"0.8\"/>\n  <rect x=\"73\" y=\"28\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"82\" y=\"28\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"91\" y=\"28\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"70\" y=\"39\" width=\"30\" height=\"10\" rx=\"1\" fill=\"#d8d0c8\" stroke=\"#b8b0a8\" stroke-width=\"0.8\"/>\n  <rect x=\"73\" y=\"40\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"82\" y=\"40\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <rect x=\"91\" y=\"40\" width=\"6\" height=\"7\" rx=\"1\" fill=\"#c0a8d0\"/>\n  <circle cx=\"38\" cy=\"21\" r=\"5\" fill=\"#f4d0a0\" stroke=\"#888\" stroke-width=\"0.8\"/>\n  <line x1=\"38\" y1=\"26\" x2=\"38\" y2=\"40\" stroke=\"#6878a0\" stroke-width=\"2\"/>\n  <line x1=\"38\" y1=\"30\" x2=\"30\" y2=\"36\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"38\" y1=\"30\" x2=\"45\" y2=\"34\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"38\" y1=\"40\" x2=\"34\" y2=\"52\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"38\" y1=\"40\" x2=\"42\" y2=\"52\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"30\" y1=\"36\" x2=\"20\" y2=\"52\" stroke=\"#a09080\" stroke-width=\"1.5\"/>\n  <rect x=\"14\" y=\"50\" width=\"14\" height=\"4\" rx=\"2\" fill=\"#a8c8e8\" stroke=\"#8898c0\" stroke-width=\"0.8\"/>\n  <rect x=\"115\" y=\"5\" width=\"100\" height=\"55\" rx=\"2\" fill=\"#e8f0e8\" stroke=\"#b8b0a8\" stroke-width=\"1\"/>\n  <line x1=\"115\" y1=\"52\" x2=\"215\" y2=\"52\" stroke=\"#c0b898\" stroke-width=\"1\"/>\n  <rect x=\"195\" y=\"5\" width=\"20\" height=\"50\" fill=\"#d8d0c8\" stroke=\"#b0a898\" stroke-width=\"0.8\"/>\n  <circle cx=\"155\" cy=\"21\" r=\"5\" fill=\"#f4d0a0\" stroke=\"#888\" stroke-width=\"0.8\"/>\n  <line x1=\"155\" y1=\"26\" x2=\"155\" y2=\"40\" stroke=\"#6878a0\" stroke-width=\"2\"/>\n  <line x1=\"155\" y1=\"30\" x2=\"162\" y2=\"36\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"155\" y1=\"30\" x2=\"148\" y2=\"37\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"155\" y1=\"40\" x2=\"151\" y2=\"52\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"155\" y1=\"40\" x2=\"159\" y2=\"52\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"162\" y1=\"36\" x2=\"167\" y2=\"52\" stroke=\"#a09080\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"167\" cy=\"53\" rx=\"5\" ry=\"2\" fill=\"#a09080\" stroke=\"#807060\" stroke-width=\"0.8\"/>\n  <line x1=\"148\" y1=\"37\" x2=\"143\" y2=\"48\" stroke=\"#a09080\" stroke-width=\"1.5\"/>\n  <rect x=\"138\" y=\"47\" width=\"10\" height=\"5\" rx=\"1\" fill=\"#c8c0b8\" stroke=\"#908880\" stroke-width=\"0.8\"/>\n  <rect x=\"5\" y=\"70\" width=\"100\" height=\"55\" rx=\"2\" fill=\"#e8f0e8\" stroke=\"#b8b0a8\" stroke-width=\"1\"/>\n  <line x1=\"5\" y1=\"117\" x2=\"105\" y2=\"117\" stroke=\"#c0b898\" stroke-width=\"1\"/>\n  <rect x=\"7\" y=\"99\" width=\"38\" height=\"17\" rx=\"3\" fill=\"#d0d8e8\" stroke=\"#9098b0\" stroke-width=\"1\"/>\n  <rect x=\"13\" y=\"93\" width=\"26\" height=\"12\" rx=\"2\" fill=\"#c0cce0\" stroke=\"#9098b0\" stroke-width=\"0.8\"/>\n  <circle cx=\"14\" cy=\"118\" r=\"5\" fill=\"#808080\" stroke=\"#606060\" stroke-width=\"0.8\"/>\n  <circle cx=\"34\" cy=\"118\" r=\"5\" fill=\"#808080\" stroke=\"#606060\" stroke-width=\"0.8\"/>\n  <circle cx=\"68\" cy=\"83\" r=\"5\" fill=\"#f4d0a0\" stroke=\"#888\" stroke-width=\"0.8\"/>\n  <line x1=\"68\" y1=\"88\" x2=\"68\" y2=\"102\" stroke=\"#6878a0\" stroke-width=\"2\"/>\n  <line x1=\"68\" y1=\"93\" x2=\"58\" y2=\"100\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"68\" y1=\"93\" x2=\"78\" y2=\"100\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"68\" y1=\"102\" x2=\"64\" y2=\"118\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"68\" y1=\"102\" x2=\"72\" y2=\"118\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"68\" cy=\"108\" rx=\"12\" ry=\"10\" fill=\"#606870\" stroke=\"#404850\" stroke-width=\"1\"/>\n  <line x1=\"58\" y1=\"100\" x2=\"63\" y2=\"99\" stroke=\"#404850\" stroke-width=\"1\"/>\n  <line x1=\"78\" y1=\"100\" x2=\"73\" y2=\"99\" stroke=\"#404850\" stroke-width=\"1\"/>\n  <rect x=\"115\" y=\"70\" width=\"100\" height=\"55\" rx=\"2\" fill=\"#f0f4f8\" stroke=\"#b8b0a8\" stroke-width=\"1\"/>\n  <rect x=\"140\" y=\"73\" width=\"60\" height=\"45\" rx=\"1\" fill=\"#c8dce8\" stroke=\"#8098b0\" stroke-width=\"1.5\"/>\n  <line x1=\"170\" y1=\"73\" x2=\"170\" y2=\"118\" stroke=\"#8098b0\" stroke-width=\"1\"/>\n  <line x1=\"140\" y1=\"96\" x2=\"200\" y2=\"96\" stroke=\"#8098b0\" stroke-width=\"1\"/>\n  <line x1=\"145\" y1=\"76\" x2=\"150\" y2=\"84\" stroke=\"#ffffff\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n  <circle cx=\"128\" cy=\"81\" r=\"5\" fill=\"#f4d0a0\" stroke=\"#888\" stroke-width=\"0.8\"/>\n  <line x1=\"128\" y1=\"86\" x2=\"128\" y2=\"100\" stroke=\"#6878a0\" stroke-width=\"2\"/>\n  <line x1=\"128\" y1=\"90\" x2=\"137\" y2=\"84\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"128\" y1=\"90\" x2=\"120\" y2=\"96\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"128\" y1=\"100\" x2=\"124\" y2=\"118\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <line x1=\"128\" y1=\"100\" x2=\"132\" y2=\"118\" stroke=\"#888\" stroke-width=\"1.5\"/>\n  <rect x=\"136\" y=\"80\" width=\"6\" height=\"6\" rx=\"1\" fill=\"#f0e8d0\" stroke=\"#c0b898\" stroke-width=\"0.8\"/>\n</svg>",
+          "script_parts": [
+            {
+              "role": "narrator",
+              "text": "コンビニで男の店員と女の店員が話しています。女の店員はこれから何をしなければなりませんか。"
+            },
+            {
+              "role": "male",
+              "text": "田中さん、ごくろうさま。田中さんの仕事は3時までだから、そろそろ終わりだね。店の中の掃除は終わった？"
+            },
+            {
+              "role": "female",
+              "text": "はい。"
+            },
+            {
+              "role": "male",
+              "text": "店の前は昼に掃除したからまだきれいだね。じゃ、最後にごみ箱のごみを店の裏に持っていって。ごみを置いておくところは分かる？"
+            },
+            {
+              "role": "female",
+              "text": "はい。あのう、すみません、まだ、窓の掃除が終わっていないんです。"
+            },
+            {
+              "role": "male",
+              "text": "それは、僕がやるからいいよ。じゃ、今頼んだことをやってから帰ってね。"
+            },
+            {
+              "role": "female",
+              "text": "はい。"
+            },
+            {
+              "role": "narrator",
+              "text": "女の店員はこれから何をしなければなりませんか。"
+            }
+          ],
+          "question": "女の店員はこれから何をしなければなりませんか。",
+          "options": [
+            "店の中を掃除する",
+            "店の前を掃除する",
+            "ごみを外に持っていく",
+            "窓を掃除する"
+          ],
+          "answer": 3,
+          "analysis": "答案是３（把垃圾袋搬到店外）。店長說店內已打掃完畢，店前中午也打掃過很乾淨，接下來要把垃圾桶的垃圾拿到店後面。田中說窗戶還沒打掃完，但店長說窗戶由他來做，讓她把剛交代的事（搬垃圾）做完後再回去。"
         }
       ]
     }
