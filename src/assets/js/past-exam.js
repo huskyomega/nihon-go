@@ -166,9 +166,7 @@
   }
 
   function saveState() {
-    const qs = currentQuestions();
-    const q = qs[currentIndex];
-    saveProgress(STATE_KEY, { cat: currentCatIndex, qId: q ? q.id : null });
+    saveProgress(STATE_KEY, { cat: currentCatIndex, idx: currentIndex });
   }
 
   function restoreState() {
@@ -177,9 +175,9 @@
     if (typeof saved.cat === 'number' && saved.cat < categories.length) {
       currentCatIndex = saved.cat;
     }
-    if (saved.qId) {
-      const idx = currentQuestions().findIndex(function (q) { return q.id === saved.qId; });
-      if (idx !== -1) currentIndex = idx;
+    if (typeof saved.idx === 'number' && saved.idx >= 0) {
+      var len = currentQuestions().length;
+      if (saved.idx < len) currentIndex = saved.idx;
     }
   }
 
