@@ -153,9 +153,9 @@
     progressBar.value = currentIndex;
   }
 
-  function switchCategory(idx) {
+  function switchCategory(idx, resetIndex) {
     currentCatIndex = idx;
-    currentIndex = 0;
+    if (resetIndex !== false) currentIndex = 0;
 
     document.querySelectorAll('#category-tabs .cat-btn').forEach(function (tab, i) {
       tab.classList.toggle('btn-accent', i === idx);
@@ -251,7 +251,7 @@
     }
 
     restoreState();
-    switchCategory(currentCatIndex);
+    switchCategory(currentCatIndex, false);
     bindEvents();
   }
 
