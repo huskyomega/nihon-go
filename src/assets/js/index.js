@@ -48,15 +48,16 @@
       </a>`).join('');
   }
 
-  function renderN4ExtraCards() {
-    if (LEVEL !== 'N4') return;
+  function renderExtraCards() {
+    const levelsWithPastExam = ['N4', 'N3'];
+    if (!levelsWithPastExam.includes(LEVEL)) return;
     const container = document.getElementById('n4-extra-cards');
     container.innerHTML = `
       <a href="past-exam.html" class="card bg-base-100 shadow hover:shadow-lg transition-shadow cursor-pointer relative overflow-hidden">
         <img src="assets/icons/quiz.svg" alt="" aria-hidden="true" class="card-bg-icon">
         <div class="card-body items-center text-center relative">
           <h2 class="card-title">考古題解析</h2>
-          <p class="text-sm text-base-content/60">JLPT N4 考古題詳解</p>
+          <p class="text-sm text-base-content/60">JLPT ${LEVEL} 考古題詳解</p>
         </div>
       </a>`;
   }
@@ -90,7 +91,7 @@
     }
 
     renderQuizCards(manifest);
-    renderN4ExtraCards();
+    renderExtraCards();
   }
 
   init();
